@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|c:\\users\\admin\\desktop\\proyectodeingensoftware\\proyectodeingensoftware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|solutionrelative:proyectodeingensoftware\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|c:\\users\\admin\\desktop\\proyectodeingensoftware\\proyectodeingensoftware\\services\\registerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|solutionrelative:proyectodeingensoftware\\services\\registerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|c:\\users\\admin\\desktop\\proyectodeingensoftware\\proyectodeingensoftware\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|solutionrelative:proyectodeingensoftware\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|c:\\users\\admin\\desktop\\proyectodeingensoftware\\proyectodeingensoftware\\services\\iregisterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|solutionrelative:proyectodeingensoftware\\services\\iregisterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|c:\\users\\admin\\desktop\\proyectodeingensoftware\\proyectodeingensoftware\\models\\custom\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|solutionrelative:proyectodeingensoftware\\models\\custom\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|c:\\users\\admin\\desktop\\proyectodeingensoftware\\proyectodeingensoftware\\models\\custom\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1806F39E-0072-430F-BEB8-A0A9FF0B3115}|ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware.csproj|solutionrelative:proyectodeingensoftware\\models\\custom\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Program.cs",
+              "RelativeDocumentMoniker": "ProyectoDeIngEnSoftware\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Program.cs",
+              "RelativeToolTip": "ProyectoDeIngEnSoftware\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T20:16:22.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "ProyectoDeIngEnSoftware\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "ProyectoDeIngEnSoftware\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:48:36.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Services\\RegisterService.cs",
+              "RelativeDocumentMoniker": "ProyectoDeIngEnSoftware\\Services\\RegisterService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Services\\RegisterService.cs",
+              "RelativeToolTip": "ProyectoDeIngEnSoftware\\Services\\RegisterService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAGEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:48:08.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRegisterService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Services\\IRegisterService.cs",
+              "RelativeDocumentMoniker": "ProyectoDeIngEnSoftware\\Services\\IRegisterService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Services\\IRegisterService.cs",
+              "RelativeToolTip": "ProyectoDeIngEnSoftware\\Services\\IRegisterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:41:09.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterRequest.cs",
+              "RelativeToolTip": "ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:21:02.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterResponse.cs",
+              "RelativeDocumentMoniker": "ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\ProyectoDeIngEnSoftware\\ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterResponse.cs",
+              "RelativeToolTip": "ProyectoDeIngEnSoftware\\Models\\Custom\\RegisterResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T17:21:00.014Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
